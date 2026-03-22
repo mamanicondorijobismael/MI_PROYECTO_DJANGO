@@ -3,7 +3,7 @@ from django.http import HttpResponse
 
 # Create your views here.
 def inicio(request):
-    return HttpResponse("¡Bienvenido a la pagina de un inicio!")
+    return HttpResponse("Hola mi nombre es Job Ismael Mamani Condori")
 
 def perro(request):
     return HttpResponse("Guau, guaa")
